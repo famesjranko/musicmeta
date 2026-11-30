@@ -157,3 +157,15 @@ run,provider,kind,count,total
 2026-11-23T17:41Z,deezer,ok,20,20
 2026-11-23T17:41Z,itunes,ok,20,20
 2026-11-23T17:41Z,lrclib,ok,20,20
+2026-11-30T18:42Z,musicbrainz-search,ok,11,20
+2026-11-30T18:42Z,musicbrainz-search,http 503,9,20
+2026-11-30T18:42Z,musicbrainz-artist,ok,6,20
+2026-11-30T18:42Z,musicbrainz-artist,http 503,14,20
+2026-11-30T18:42Z,listenbrainz,ok,20,20
+2026-11-30T18:42Z,listenbrainz-labs,ok,20,20
+2026-11-30T18:42Z,wikidata,ok,20,20
+2026-11-30T18:42Z,wikipedia,ok,20,20
+2026-11-30T18:42Z,coverartarchive,ok,20,20
+2026-11-30T18:42Z,deezer,ok,20,20
+2026-11-30T18:42Z,itunes,ok,20,20
+2026-11-30T18:42Z,lrclib,ok,20,20
