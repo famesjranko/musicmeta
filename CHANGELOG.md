@@ -29,12 +29,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Fixed
-- MusicBrainz typo suggestions retain punctuation-only artists such as !!! and +/-, so title-only results no longer displace their matches (#442)
-- MusicBrainz finds recordings and releases with explicit featured artists and keeps both artists in typo suggestions (#441)
-
-## [0.15.0] - 2026-11-09
-
 ### Breaking Changes
 - Android minSdk is now 24 (was 21): raise your app's minSdk; 0.12.0–0.14.0 already needed API 24 at runtime and could throw NoSuchMethodError on API 21–23 (#427)
 
@@ -63,7 +57,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Search drops supplemental rows repeating an identity-provider title and artist unless edition details differ, so fewer than `limit` may return; look-alike entities keep separate rows (#421)
 - Search folds typographic quotes, apostrophes, hyphens and ellipses without changing enrichment matching; fuzzy results keep relevance ahead of edition evidence
 - MusicBrainz typo suggestions require the title's words, with or without an artist; words with digits stay exact, and a title with no digit-free word of 4+ code points gets none (#414, #417)
-- MusicBrainz typo suggestions with an artist tolerate a misspelled artist word and require every artist word to match; featured credits can still miss (#430)
+- MusicBrainz typo suggestions with an artist tolerate a misspelled artist word and require every artist word to match (#430)
+- MusicBrainz typo suggestions retain punctuation-only artists such as !!! and +/-, so title-only results no longer displace their matches (#442)
+- MusicBrainz supports one whitespace-delimited `feat.`, `ft.` or `featuring` with two nonblank sides in artist fields, including typo suggestions; guest lists and title credits are not split (#441)
 
 ## [0.14.0] - 2026-10-08
 
