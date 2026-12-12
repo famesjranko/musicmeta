@@ -262,7 +262,7 @@ than it looks like, each learned the hard way.
   opposite, that `ignore` suppresses security updates too. So the behaviour is what the tool tests
   today, not what its documentation promises, and nothing here would notice if it changed: the
   failure is silent and looks exactly like having no vulnerabilities.
-- **`minSdk = 24` is not tested as a floor.** Robolectric 4.17, the pinned version, includes SDK 24
+- **`minSdk = 24` is not tested as a floor.** Robolectric 4.18.1, the pinned version, includes SDK 24
   (`7.0.0_r1`) in `org.robolectric.plugins.DefaultSdkProvider`, so it could run a test at API 24.
   The cache tests pin `sdk = [34]`, `androidTest/` runs nowhere, and no check stops a call above
   API 24. Nothing therefore runs core on API 24 or checks that the floor stays sufficient.
