@@ -206,3 +206,22 @@ run,provider,kind,count,total
 2026-12-21T14:35Z,deezer,ok,20,20
 2026-12-21T14:35Z,itunes,ok,20,20
 2026-12-21T14:35Z,lrclib,ok,20,20
+2026-12-28T16:08Z,musicbrainz-search,ok,1,20
+2026-12-28T16:08Z,musicbrainz-search,http 503,3,20
+2026-12-28T16:08Z,musicbrainz-search,transport connect,1,20
+2026-12-28T16:08Z,musicbrainz-search,transport timeout,15,20
+2026-12-28T16:08Z,musicbrainz-artist,ok,1,20
+2026-12-28T16:08Z,musicbrainz-artist,http 503,3,20
+2026-12-28T16:08Z,musicbrainz-artist,transport timeout,16,20
+2026-12-28T16:08Z,listenbrainz,ok,2,20
+2026-12-28T16:08Z,listenbrainz,transport connect,2,20
+2026-12-28T16:08Z,listenbrainz,transport timeout,16,20
+2026-12-28T16:08Z,listenbrainz-labs,ok,5,20
+2026-12-28T16:08Z,listenbrainz-labs,transport timeout,15,20
+2026-12-28T16:08Z,wikidata,ok,20,20
+2026-12-28T16:08Z,wikipedia,ok,20,20
+2026-12-28T16:08Z,coverartarchive,ok,6,20
+2026-12-28T16:08Z,coverartarchive,transport timeout,14,20
+2026-12-28T16:08Z,deezer,ok,20,20
+2026-12-28T16:08Z,itunes,ok,20,20
+2026-12-28T16:08Z,lrclib,ok,20,20
