@@ -40,7 +40,7 @@ binary-compatibility-validator = "0.18.2"
 
 # Formatting and style. Not stock: `.editorconfig` selects the `intellij_idea` code style over
 # ktlint's own default and disables the wrapping rules, each with its reasoning next to it.
-ktlint-gradle = "14.2.0"
+ktlint-gradle = "15.0.1"
 
 # The ktlint the plugin runs, pinned rather than left to the plugin's default. Three things read
 # this number: `build.gradle.kts` sets the gate to it, `scripts/format-on-write.sh` refuses to
